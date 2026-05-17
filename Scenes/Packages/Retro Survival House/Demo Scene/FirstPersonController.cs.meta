@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 42406bd5cd8a27144a07542e7f7b8e75
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 263892
+  packageName: Retro Assets - Modular Survival House
+  packageVersion: 1.0.0
+  assetPath: Assets/Retro Survival House/Demo Scene/FirstPersonController.cs
+  uploadId: 675122

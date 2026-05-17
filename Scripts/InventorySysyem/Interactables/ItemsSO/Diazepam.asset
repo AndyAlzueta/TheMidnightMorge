@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79484ace3e5050346be1d5362bd29283, type: 3}
+  m_Name: Diazepam
+  m_EditorClassIdentifier: Assembly-CSharp::MidnightMorgue.Interaction.PillItemData
+  ItemName: Diazepam
+  Description: "Eficaz moderador de estres y ansiedad. Efectos positivos en el tiempo.
+    (1 min) \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  Icon: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  IsUsable: 1
+  PreviewPrefab: {fileID: 4774368871562148417, guid: 079090eecdf41af4fbae75b6026c3ff0, type: 3}
+  PreviewScale: 0.05
+  PreviewRotationOffset: {x: 90, y: 0, z: 0}
+  <Type>k__BackingField: 1
+  <RecoveryAmount>k__BackingField: 10
+  <BufferDuration>k__BackingField: 60
